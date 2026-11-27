@@ -1,0 +1,34 @@
+
+.disponibilidad-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 6px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.disponibilidad-item:hover {
+  background-color: #f0f6fa;
+}
+
+.disponibilidad-item input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: #2878b8;
+  cursor: pointer;
+}
+
+.disponibilidad-nombre {
+  flex: 1;
+  color: #43516b;
+  font-size: 13px;
+}
+
+.disponibilidad-cantidad {
+  color: #8293a5;
+  font-size: 12px;
+}

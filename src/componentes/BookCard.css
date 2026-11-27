@@ -1,0 +1,106 @@
+
+/* ===== TARJETA DE LIBRO ===== */
+
+.book-card {
+  min-width: 0;
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  padding: 14px;
+  border: 1px solid #e9eef4;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(28, 70, 110, 0.05);
+}
+
+/* Portada del libro */
+.book-cover {
+  display: block;
+  width: 40%;
+  max-width: 150px;
+  min-width: 95px;
+  min-height: 190px;
+  align-self: stretch;
+  border-radius: 7px;
+  object-fit: cover;
+  background: #edf2f7;
+}
+
+/* Información del libro */
+.book-info {
+  min-width: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.book-info h3 {
+  margin: 8px 0 0;
+  color: #14264f;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+/* Autor */
+.book-author {
+  margin: -4px 0 0;
+  color: #687995;
+  font-size: 15px;
+}
+
+/* Disponibilidad */
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.availability.available {
+  background: #d9faec;
+  color: #0a9a6b;
+}
+
+.availability.unavailable {
+  background: #fce7e7;
+  color: #b42323;
+}
+
+/* Calificación */
+.book-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 15px;
+}
+
+.star {
+  color: #f2ae13;
+  font-size: 22px;
+}
+
+.reviews {
+  color: #78879d;
+}
+
+/* Categorías */
+.book-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.category {
+  padding: 6px 9px;
+  border-radius: 14px;
+  background: #edf3fa;
+  color: #435875;
+  font-size: 11px;
+}

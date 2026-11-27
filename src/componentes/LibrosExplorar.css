@@ -1,0 +1,51 @@
+
+.libros-explorar {
+  width: 100%;
+  margin-top: 25px;
+}
+
+.libros-explorar-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.libros-explorar-encabezado h2 {
+  margin: 0;
+  color: #14264f;
+  font-size: 20px;
+}
+
+.libros-explorar-encabezado span {
+  color: #8293a5;
+  font-size: 13px;
+}
+
+.libros-explorar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.ordenar-libros {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ordenar-libros label {
+  color: #8293a5;
+  font-size: 11px;
+}
+
+.ordenar-libros select {
+  padding: 7px 10px;
+  border: 1px solid #e1e9f0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #43516b;
+  font-size: 11px;
+  outline: none;
+  cursor: pointer;
+}

@@ -1,0 +1,40 @@
+
+.temas-populares {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  width: 100%;
+  margin: 12px 0 18px;
+}
+
+.tema-etiqueta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 7px 15px;
+  border: 1px solid #e1e9f0;
+  border-radius: 20px;
+  background-color: #ffffff;
+  color: #43516b;
+  font-size: 11px;
+  white-space: nowrap;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.tema-activo {
+  border-color: #08649b;
+  background-color: #08649b;
+  color: #ffffff;
+}
+
+.mas-categorias {
+  cursor: pointer;
+}
+
+.flecha-temas {
+  font-size: 15px;
+  line-height: 10px;
+}

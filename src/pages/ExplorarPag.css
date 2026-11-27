@@ -1,0 +1,16 @@
+
+/* Contenedor principal de la página */
+.explore-page {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  min-height: calc(100vh - 72px);
+  padding: 30px 4.5%;
+  background-color: #f5faff;
+}
+
+/* Contenido ubicado a la derecha de los filtros */
+.explore-content {
+  flex: 1;
+  min-width: 0;
+}
